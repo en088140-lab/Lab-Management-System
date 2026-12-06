@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="LabSync mark">
+  <defs>
+    <linearGradient id="g" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4B2BFF"/>
+      <stop offset=".55" stop-color="#9B2BFF"/>
+      <stop offset="1" stop-color="#E0186C"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="19" fill="url(#g)"/>
+  <path d="M20 15h14v7h-3v23h15v-8h7v15H20V22h-3v-7h3Z" fill="#fff"/>
+  <circle cx="45" cy="18" r="4.5" fill="#18E5A2"/>
+  <circle cx="53" cy="27" r="3" fill="#FFC93C"/>
+</svg>
